@@ -1,0 +1,3 @@
+The purpose of CR-batch is to apply Conflict Resolution (CR), as implemented in [ODCleanStore] (https://sourceforge.net/p/odcleanstore/wiki/Home/), to entire datasets (opposed to usage in ODCleanStore for small query results only). CR-batch will be a standalone executable which 
+* gets credentials for an ODCleanStore clean database instance, specification of which data to process and other CR settings and
+* produces files with processed data, i.e. having URI resources resolved according to owl:sameAs links in the data and having conflicting values resolved according to CR settings (see [ODCleanStore documentation](http://sourceforge.net/projects/odcleanstore/files/manual/)).
