@@ -15,6 +15,7 @@ The purpose of CR-batch is to apply Conflict Resolution (CR), as implemented in 
 * Conflict resolution applied to data will
     * replace all occurring URIs connected with an owl:sameAs path with a single chosen URI ("canonical URI")
     * resolve conflicting values occurring as objects of triples having the same subject and predicate (after URIs are replaced with canonical URIs) according to given CR settings (e.g. choose latest value, choose best value, compute average)
+* There will be an option to export resolved canonical URIs and import them as preferred canonical URIs in another run of CR-batch.
 * The user can choose whether conflicts and owl:sameAs links are resolved for all data to be processed in one go, or separately for named graphs having a different publisher. In the latter case, the output will also contain owl:sameAs links connecting data from different publishers.
 * Optionally, a constraint can be given (as a SPARQL pattern) on which triples the user is interested in. The output will then contain only these initial triples and triples transitively reachable from the initial triples _after_ CR is applied.
 * The output consists of resolved triples in TTL together with metadata and additional provenance metadata. If conflicts are resolved separately per publisher, there will be a separate output file for each publisher and a file containing owl:sameAs links connecting data from different publishers.
